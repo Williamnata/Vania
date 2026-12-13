@@ -1,0 +1,15 @@
+{
+    "name": "laravel/vania",
+    "autoload": {
+        "psr-4": {
+            "Laravel\\Vania\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "William Natã",
+            "email": "ws163994@gmail.com"
+        }
+    ],
+    "require": {}
+}
