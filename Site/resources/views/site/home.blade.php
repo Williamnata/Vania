@@ -88,7 +88,7 @@
 
 <section class="sobre" id="sobre">
   <div class="wrap">
-    <div class="arco-arte" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="foto-sobre"><img src="{{ asset('images/monograma-sobre.png') }}" alt="Monograma da Vânia Sonhos em Festas" loading="lazy"></div>
     <div>
       <h2>Vânia sonhos em festas</h2>
       <p>Alugamos arcos, cortinas, painéis, mesas e acessórios para que a sua festa fique do jeito que você imaginou, sem a necessidade de comprar peças que serão usadas uma única vez. Cada pedido é atendido de perto, do tema à montagem.</p>
