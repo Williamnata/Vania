@@ -1,5 +1,5 @@
 (function () {
-  var NUMERO = document.body.dataset.wa;
+  var NUMERO = '5571987499894';
 
   // Carrossel da página inicial
   var box = document.querySelector('.carrossel');
@@ -47,7 +47,7 @@
         document.getElementById('det-preco').textContent = p.dataset.preco;
         document.getElementById('det-desc').textContent = p.dataset.desc;
         document.getElementById('det-wa').href = 'https://wa.me/' + NUMERO + '?text=' +
-          encodeURIComponent('Olá, quero um orçamento do item: ' + p.dataset.nome);
+          encodeURIComponent('Ol\u00e1, quero um or\u00e7amento do item: ' + p.dataset.nome);
         d.showModal();
       });
     });
