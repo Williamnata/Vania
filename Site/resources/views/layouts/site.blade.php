@@ -50,6 +50,6 @@
 </footer>
 
 <a class="wa" href="https://wa.me/message/2TSIL25BQ4XQK1" target="_blank" rel="noopener">WhatsApp</a>
-<script src="{{ asset('js/site.js') }}"></script>
+<script src="{{ asset('js/site.js') }}?v=20261213"></script>
 </body>
 </html>

@@ -13,7 +13,7 @@ class Configuracao extends Model
     public static function atual(): self
     {
         return static::first() ?? static::create([
-            'whatsapp' => '5500000000000',
+            'whatsapp' => '557187499894',
             'email' => 'contato@exemplo.com.br',
             'instagram' => '',
             'texto_topo' => 'Orçamento sem compromisso, com entrega, montagem e retirada',

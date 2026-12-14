@@ -1,5 +1,5 @@
 (function () {
-  var NUMERO = '5571987499894';
+  var NUMERO = '557187499894';
 
   // Carrossel da página inicial
   var box = document.querySelector('.carrossel');
