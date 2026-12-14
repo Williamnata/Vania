@@ -9,7 +9,6 @@ use Illuminate\Support\Facades\Route;
 
 // Site público
 Route::get('/', [HomeController::class, 'index'])->name('home');
-Route::get('/buscar', [CategoriaController::class, 'search'])->name('produtos.buscar');
 Route::get('/categorias/{categoria:slug}', [CategoriaController::class, 'show'])->name('categorias.show');
 Route::post('/orcamentos', [OrcamentoController::class, 'store'])->middleware('throttle:10,1')->name('orcamentos.store');
 

@@ -13,11 +13,6 @@
   </div>
 
   <div class="wrap">
-    <form class="busca-itens" method="GET" action="{{ route('produtos.buscar') }}" role="search">
-      <label for="buscar-item">Pesquisar item em todas as categorias</label>
-      <div class="busca-campo"><input id="buscar-item" type="search" name="q" placeholder="Ex.: painel, arco, mesa..." maxlength="100" required><button class="btn" type="submit">Pesquisar</button></div>
-    </form>
-
     <nav class="outras" aria-label="Categorias">
       @foreach($categorias as $c)
         <a href="{{ route('categorias.show', $c->slug) }}" @if($c->id === $categoria->id) aria-current="page" @endif>{{ $c->nome }}</a>
